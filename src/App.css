@@ -1,0 +1,178 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+.ngo-name {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.nav-right a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-right a:hover {
+  color: red;
+}
+
+.donate-btn {
+  background: red;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* ================= HERO ================= */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+}
+
+/* ================= SECTIONS ================= */
+.section {
+  padding: 40px 20px;
+  background: white;
+  margin: 20px;
+  border-radius: 12px;
+}
+
+/* ================= CARDS ================= */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* ================= NEWS ================= */
+.news-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.news-card {
+  background: #eef;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* ================= REVIEWS ================= */
+.review-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.review {
+  background: #e8f5e9;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* ================= FLOAT DONATION ================= */
+.donation-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: red;
+  color: white;
+  padding: 16px 20px;
+  border-radius: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ================= DONATION SECTION ================= */
+.donation-section {
+  padding: 40px 20px;
+  margin: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.donation-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.donation-image {
+  width: 220px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: block;
+}
+
+.donation-text {
+  text-align: left;
+  font-size: 14px;
+}
+
+.donation-note {
+  margin-top: 10px;
+  color: green;
+  font-weight: bold;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: gray;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .ngo-name {
+    font-size: 12px;
+  }
+
+  .nav-right a {
+    margin-left: 10px;
+    font-size: 14px;
+  }
+
+  .donation-text {
+    text-align: center;
+  }
+}
